@@ -15,7 +15,7 @@ strip = true
 
 [dependencies]
 etag = "4.0.0"
-futures = "0.3.32"
-serde = { version = "1.0.228", features = ["derive"] }
-toml = "1.1.2"
+futures = "0.3.34"
+serde = { version = "1.0.230", features = ["derive"] }
+toml = "1.2.3"
 wit-bindgen = { version = "0.64.0", features = ["bitflags", "futures-stream", "async-spawn", "inter-task-wakeup"] }
